@@ -3,3 +3,5 @@
 [08_09.pptx](https://github.com/MairaGauges/Thesis/files/9572777/08_09.pptx)
 
 [15_09.pptx](https://github.com/MairaGauges/Thesis/files/9573984/15_09.pptx)
+
+[22_09.pptx](https://github.com/MairaGauges/Thesis/files/9624553/22_09.pptx)
