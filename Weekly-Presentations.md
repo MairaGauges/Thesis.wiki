@@ -7,3 +7,5 @@
 [22_09.pptx](https://github.com/MairaGauges/Thesis/files/9624553/22_09.pptx)
 
 [28_09.pptx](https://github.com/MairaGauges/Thesis/files/9663175/28_09.pptx)
+
+[06_10.pptx](https://github.com/MairaGauges/Thesis/files/9724106/06_10.pptx)
