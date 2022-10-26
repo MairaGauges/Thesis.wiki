@@ -11,3 +11,4 @@
 [06_10.pptx](https://github.com/MairaGauges/Thesis/files/9724106/06_10.pptx)
 
 [20_10.pptx](https://github.com/MairaGauges/Thesis/files/9829286/20_10.pptx)
+
