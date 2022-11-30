@@ -16,8 +16,8 @@
 
 [02_11.pptx](https://github.com/MairaGauges/Thesis/files/9920853/02_11.pptx)
 
-[17_11.pptx](https://github.com/MairaGauges/Thesis/files/10039340/17_11.pptx)
-
 [09_11.pptx](https://github.com/MairaGauges/Thesis/files/9971524/09_11.pptx)
 
+[17_11.pptx](https://github.com/MairaGauges/Thesis/files/10039340/17_11.pptx)
 
+[24_11.pptx](https://github.com/MairaGauges/Thesis/files/10121561/24_11.pptx)
